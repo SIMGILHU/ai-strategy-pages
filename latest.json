@@ -1,0 +1,14 @@
+{
+  "app": "AI 전략실",
+  "applicationId": "kr.hanyoungin.aistrategy",
+  "variant": "release",
+  "versionCode": 320,
+  "versionName": "1.0.320-dbfe897",
+  "commit": "dbfe897c0ab8f7d530b23e5bb8665c4515d29df3",
+  "builtAt": "2026-12-12T07:55:53.756Z",
+  "file": "ai-strategy.apk",
+  "bytes": 6162800,
+  "sha256": "ebcec4e38682c04ed15c778e80b04bfbc0c00e875d862fa5547238107e8e8d1b",
+  "signerSha256": "8f15223a5fb2cacf803b68500d9257848b3b0d0ec21583d7ad9200f845e89aa9",
+  "minAndroid": "7.0 (API 24)"
+}
