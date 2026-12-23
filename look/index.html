@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI 전략실, 더 보기 좋은 방향</title>
+<meta name="description" content="지금 화면과 추천안을 폰, 폴드, 컴퓨터 크기로 나란히 봅니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI 전략실, 더 보기 좋은 방향">
+<meta property="og:description" content="지금 화면과 추천안을 폰, 폴드, 컴퓨터 크기로 나란히 봅니다.">
+<meta property="og:image" content="https://simgilhu.github.io/ai-strategy-pages/look/img/og.jpg">
+<link rel="icon" href="kit/logo-mark.svg">
+<style>
+@font-face{font-family:"Strategy Sans";src:url("kit/strategy-sans-ext.woff2") format("woff2");font-weight:45 930;font-display:swap;unicode-range:U+AC00-D7A3}
+@font-face{font-family:"Strategy Sans";src:url("kit/strategy-sans.woff2") format("woff2");font-weight:45 930;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#FCFBF7;color:#14283F;font:500 17px/1.65 "Strategy Sans","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+main{max-width:1180px;margin:0 auto;padding:44px 20px 72px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.25;font-weight:780;letter-spacing:-.03em;text-wrap:balance}
+.lead{max-width:36em;margin-top:16px;font-size:18px}
+.go{display:inline-flex;align-items:center;min-height:54px;margin-top:24px;padding:0 26px;border-radius:8px;background:#14283F;color:#fff;font-weight:740;text-decoration:none}
+.go+small{display:block;margin-top:10px;font-size:15px;color:#5B6672}
+h2{font-size:26px;line-height:1.35;font-weight:760;letter-spacing:-.02em;margin:56px 0 14px}
+h3{font-size:20px;font-weight:740;margin:34px 0 4px}
+h3+p{color:#3E4C5B;max-width:40em;margin-bottom:14px}
+.size{position:sticky;top:0;z-index:2;display:flex;gap:4px;padding:10px 0;background:#FCFBF7;border-bottom:1px solid #E3DFD5}
+.size button{font:inherit;font-weight:640;color:#5B6672;background:none;border:0;min-height:44px;padding:0 16px;cursor:pointer;border-radius:6px}
+.size [aria-pressed=true]{background:#14283F;color:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.pair img,.alts img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 0 0 1px #D9D4C7}
+figcaption{font-size:15px;font-weight:700;margin-bottom:8px}.pair figure:first-child figcaption{color:#5B6672}
+[data-size="412"] .pair{max-width:780px;gap:24px}
+.alts{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:20px}
+.alts b{display:block;margin-top:12px;font-weight:740}.alts p{font-size:16px;line-height:1.55;color:#3E4C5B}
+.t{overflow-x:auto;margin-top:18px}table{border-collapse:collapse;min-width:min(100%,460px)}th,td{text-align:left;padding:10px 26px 10px 0;border-bottom:1px solid #E3DFD5;font-variant-numeric:tabular-nums;white-space:nowrap}th{font-size:15px;color:#5B6672;font-weight:640}tr.me td{font-weight:760}
+ul.p{padding-left:1.1em;max-width:40em}ul.p li{margin:8px 0}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid #A2742A;outline-offset:3px}
+@media(max-width:760px){.alts{grid-template-columns:1fr 1fr}[data-size="1440"] .pair,[data-size="880"] .pair{grid-template-columns:1fr;gap:20px}[data-size="412"] .pair{gap:12px}}
+</style>
+</head>
+<body>
+<main data-size="412">
+  <h1>더 보기 좋은 방향이 있습니다</h1>
+  <p class="lead">사옥 그림은 그대로 두고 두 가지를 바꿉니다. 앱을 열면 무엇을 정하셔야 하는지가 바로 글로 읽히고, 안쪽 화면으로 들어가도 사옥이 사라지지 않습니다.</p>
+  <a class="go" href="try/">추천안 직접 눌러 보기</a>
+  <small>시안입니다. 지금 쓰시는 앱은 바뀌지 않았고, 화면 속 일과 사람은 모두 시험 자료입니다.</small>
+
+  <h2>지금과 추천안</h2>
+  <div class="size" role="group" aria-label="화면 크기">
+    <button data-w="412" aria-pressed="true">폰</button><button data-w="880" aria-pressed="false">폴드 안쪽</button><button data-w="1440" aria-pressed="false">컴퓨터</button>
+  </div>
+  <section data-s="home"><h3>첫 화면</h3><p>맨 앞에 선 사람의 말이 크게 적힙니다. 그림 속 번호를 누르면 그 사람이 말합니다. 떠 있던 단추와 이름표는 크게 줄었습니다.</p><div class="pair"></div></section>
+  <section data-s="decide"><h3>정하실 일</h3><p>네 건이 잘리지 않고 한 번에 보입니다. 목록의 번호와 그림 속 사람의 번호가 같습니다.</p><div class="pair"></div></section>
+  <section data-s="work"><h3>안쪽 화면(제작 진행)</h3><p>지금은 빈 선택 칸 하나입니다. 추천안은 업무 세 건을 바로 펼치고, 옆이나 위에 사옥의 업무 길을 둡니다. 메뉴도 첫 화면과 같습니다.</p><div class="pair"></div></section>
+
+  <h2>대신 약해지는 것</h2>
+  <ul class="p">
+    <li>작업장, 휴게 같은 방 단추가 메뉴에서 빠집니다. 폰에서는 「사옥」을 한 번 더 누르면 방 목록이 나옵니다.</li>
+    <li>폰 첫 화면에는 회장실 앞 세 사람만 보입니다. 네 번째 오비서는 「다음」이나 목록으로 만납니다.</li>
+    <li>정하는 일 자체는 지금처럼 앱 밖에서 합니다. 그래서 단추 이름도 「정하기」가 아니라 「자세히 보기」입니다.</li>
+    <li>정하실 일이 없는 날의 첫 화면은 아직 그리지 않았습니다. 앱에 옮길 때 함께 만듭니다.</li>
+  </ul>
+
+  <h2>함께 만들어 본 다른 네 방향</h2>
+  <p>추천안은 이 넷에서 좋은 점을 골라 합친 것입니다.</p>
+  <div class="alts">
+    <div><img src="img/alt-a.webp" alt="가안 폰 첫 화면" width="480" height="1118"><b>가. 그림이 말하게</b><p>짜임은 지금과 비슷하고, 금색을 정하실 일에만 씁니다.</p></div>
+    <div><img src="img/alt-b.webp" alt="나안 폰 첫 화면" width="480" height="1118"><b>나. 사옥 안에서 일한다</b><p>안쪽 화면도 그 방에서 열립니다. 이 점을 가져왔습니다.</p></div>
+    <div><img src="img/alt-c.webp" alt="다안 폰 첫 화면" width="480" height="1118"><b>다. 회장님 책상에서 시작</b><p>한 사람의 말만 크게 보입니다. 첫 화면의 바탕이 됐습니다.</p></div>
+    <div><img src="img/alt-d.webp" alt="라안 폰 첫 화면" width="480" height="1118"><b>라. 네 건을 모두 펼친다</b><p>번호로 사람과 일을 잇습니다. 번호와 메뉴를 가져왔습니다.</p></div>
+  </div>
+
+  <h2>심사 점수</h2>
+  <p>AI 심사 둘에게 어느 것이 지금 화면이고 새 안인지 알리지 않고 다섯을 보였습니다. 10점 만점입니다.</p>
+  <div class="t"><table>
+    <tr><th>화면</th><th>쓰는 사람의 눈</th><th>만드는 사람의 눈</th></tr>
+    <tr class="me"><td>추천안</td><td>8.5</td><td>8.4</td></tr>
+    <tr><td>라</td><td>7.9</td><td>8.6</td></tr>
+    <tr><td>나</td><td>8.2</td><td>8.1</td></tr>
+    <tr><td>다</td><td>8.3</td><td>7.5</td></tr>
+    <tr><td>지금 화면</td><td>4.6</td><td>4.8</td></tr>
+  </table></div>
+  <p style="max-width:40em;margin-top:14px">새 안끼리는 차이가 작고, 지금 화면과의 차이는 큽니다. 가장 낮은 점수는 지금의 안쪽 화면(2.3~2.5점)이었습니다. 「가」는 추천안에 가져온 것이 적어 이 심사에서는 뺐습니다. 추천안은 이 심사에서 나온 지적을 받아 한 번 더 고친 모습입니다.</p>
+</main>
+<script>
+const main=document.querySelector("main"),N={home:"첫 화면",decide:"정하실 일",work:"제작 진행"},H={412:[640,1491],880:[1100,1225],1440:[1440,900]};
+function draw(w){main.dataset.size=w;document.querySelectorAll(".size button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.w===w));
+ document.querySelectorAll("[data-s]").forEach(s=>{s.querySelector(".pair").innerHTML=[["before","지금"],["after","추천안"]].map(([k,t])=>`<figure><figcaption>${t}</figcaption><a href="img/${k}-${s.dataset.s}-${w}.webp"><img src="img/${k}-${s.dataset.s}-${w}.webp" alt="${t} ${N[s.dataset.s]}" width="${H[w][0]}" height="${H[w][1]}"></a></figure>`).join("")})}
+draw("412");document.querySelector(".size").addEventListener("click",e=>{const b=e.target.closest("button");if(b)draw(b.dataset.w)});
+</script>
+</body>
+</html>
